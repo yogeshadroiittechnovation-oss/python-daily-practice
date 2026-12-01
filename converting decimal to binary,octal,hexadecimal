@@ -1,0 +1,4 @@
+A=int(input("enter a:"))
+print("binary A:",bin(A)[2:])
+print("octal A:",oct(A)[2:])
+print("hexadecimal A:",hex(A)[2:])
