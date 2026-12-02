@@ -1,0 +1,6 @@
+n=int(input("enter a number;"))
+p=int(input("enter a number;"))
+if (n>p):
+    print("grater number is", n)
+else:
+    print("grater number is ",p)
