@@ -1,5 +1,7 @@
 n=int(input("enter a number;"))
 if (n>0 and n%2==0):
     print("given number is positve and even")
-else:
+elif(n<0 and n%2!=0):
     print("given number is negative and odd")
+else:
+    print("the given number is not positive and even")
