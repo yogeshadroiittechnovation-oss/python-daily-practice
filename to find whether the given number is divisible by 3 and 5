@@ -1,0 +1,9 @@
+n=int(input("enter a number;"))
+if ( n%3==0 and n%5==0):
+    print("given number is divisible by 3 and 5")
+elif(n%3==0):
+    print("the given number is only divisible by 3 ")
+elif(n%5==0):
+    print("the given number is only divisible by 5 ")
+else:
+    print("the given number is not divisible by 3 and 5")
