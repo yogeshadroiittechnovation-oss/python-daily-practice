@@ -1,0 +1,6 @@
+year=int(input("Enter the year"))
+a=year%4==0
+if(year%4==0):
+    print("this is leap year")
+else:
+    print("this is not a leap year")
