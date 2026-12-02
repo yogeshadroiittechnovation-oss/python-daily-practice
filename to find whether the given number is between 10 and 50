@@ -1,0 +1,5 @@
+n=int(input("enter a number;"))
+if ( n>10 and n<50):
+    print("the given number is between 10 and 50")
+else:
+    print("the given number is not between 10 and 50 ")
