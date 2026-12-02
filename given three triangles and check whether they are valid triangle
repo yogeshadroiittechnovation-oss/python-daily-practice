@@ -1,0 +1,7 @@
+a=30
+b=30
+c=30
+if(a==b==c):
+    print("the given angles represent a triagle")
+else:
+    print("the given angle doesn't represent a triangle")
